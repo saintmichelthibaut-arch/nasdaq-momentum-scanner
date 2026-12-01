@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-01T10:10:01+00:00",
+ "generated_at_utc": "2026-12-01T23:42:13+00:00",
  "market_date": {
-  "US": "2026-11-30",
-  "EU": "2026-11-30"
+  "US": "2026-12-01",
+  "EU": "2026-12-01"
  },
  "profile": "swing",
  "rules": {
@@ -13,125 +13,113 @@
  },
  "alerts": [
   {
-   "ticker": "HO.PA",
-   "name": "Thales",
-   "currency": "EUR",
-   "price": 237.9,
-   "chg_1d": -0.0054,
-   "rvol": 3.92,
-   "score": 58.79,
-   "breakout": false,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "volume 3,9 fois la normale, plafond à 2,8 % (244,60)"
-  },
-  {
-   "ticker": "PANW",
-   "name": "Palo Alto Networks",
+   "ticker": "BE",
+   "name": "Bloom Energy",
    "currency": "USD",
-   "price": 403.96,
-   "chg_1d": 0.1014,
-   "rvol": 1.512,
-   "score": 53.2,
+   "price": 227.22,
+   "chg_1d": 0.1809,
+   "rvol": 2.228,
+   "score": 56.33,
    "breakout": true,
    "triggers": [
+    "rvol",
     "breakout_volume"
    ],
-   "reason": "cassure du plus haut 20 séances à 390,00"
+   "reason": "volume 2,2 fois la normale, cassure du plus haut 20 séances à 220,50"
   },
   {
-   "ticker": "NET",
-   "name": "Cloudflare",
+   "ticker": "PLAB",
+   "name": "Photronics",
    "currency": "USD",
-   "price": 331.75,
-   "chg_1d": 0.1178,
-   "rvol": 1.523,
-   "score": 51.99,
-   "breakout": true,
-   "triggers": [
-    "breakout_volume"
-   ],
-   "reason": "cassure du plus haut 20 séances à 326,50"
-  },
-  {
-   "ticker": "RBRK",
-   "name": "Rubrik",
-   "currency": "USD",
-   "price": 116.73,
-   "chg_1d": 0.034,
-   "rvol": 3.109,
-   "score": 43.52,
+   "price": 28.01,
+   "chg_1d": 0.0432,
+   "rvol": 3.516,
+   "score": 49.13,
    "breakout": false,
    "triggers": [
     "rvol"
    ],
-   "reason": "volume 3,1 fois la normale"
+   "reason": "volume 3,5 fois la normale"
   },
   {
-   "ticker": "IBM",
-   "name": "IBM",
+   "ticker": "ACLS",
+   "name": "Axcelis Technologies",
    "currency": "USD",
-   "price": 245.24,
-   "chg_1d": -0.0114,
-   "rvol": 2.182,
-   "score": 42.62,
+   "price": 110.29,
+   "chg_1d": 0.0337,
+   "rvol": 2.531,
+   "score": 48.78,
    "breakout": false,
    "triggers": [
     "rvol"
    ],
-   "reason": "volume 2,2 fois la normale, plafond à 5,2 % (258,09)"
-  },
-  {
-   "ticker": "FN",
-   "name": "Fabrinet",
-   "currency": "USD",
-   "price": 326.07,
-   "chg_1d": 0.0601,
-   "rvol": 2.978,
-   "score": 41.28,
-   "breakout": false,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "volume 3,0 fois la normale"
-  },
-  {
-   "ticker": "SWKS",
-   "name": "Skyworks Solutions",
-   "currency": "USD",
-   "price": 85.12,
-   "chg_1d": -0.0178,
-   "rvol": 2.015,
-   "score": 40.93,
-   "breakout": false,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "volume 2,0 fois la normale, plafond à 9,5 % (93,24)"
+   "reason": "volume 2,5 fois la normale"
   },
   {
    "ticker": "SNOW",
    "name": "Snowflake",
    "currency": "USD",
-   "price": 291.21,
-   "chg_1d": 0.054,
-   "rvol": 2.292,
-   "score": 31.6,
+   "price": 299.72,
+   "chg_1d": 0.0292,
+   "rvol": 2.055,
+   "score": 48.66,
    "breakout": false,
    "triggers": [
     "rvol"
    ],
-   "reason": "volume 2,3 fois la normale"
+   "reason": "le volume accélère régulièrement, volume 2,1 fois la normale"
   },
   {
-   "ticker": "NTAP",
-   "name": "NetApp",
+   "ticker": "GTLB",
+   "name": "GitLab",
    "currency": "USD",
-   "price": 169.2,
-   "chg_1d": -0.0201,
-   "rvol": 2.049,
-   "score": 23.06,
+   "price": 47.57,
+   "chg_1d": 0.0292,
+   "rvol": 2.918,
+   "score": 44.58,
+   "breakout": false,
+   "triggers": [
+    "rvol"
+   ],
+   "reason": "le volume accélère depuis 2 séances, volume 2,9 fois la normale"
+  },
+  {
+   "ticker": "MDB",
+   "name": "MongoDB",
+   "currency": "USD",
+   "price": 336.0,
+   "chg_1d": 0.0247,
+   "rvol": 2.089,
+   "score": 39.17,
+   "breakout": false,
+   "triggers": [
+    "rvol"
+   ],
+   "reason": "volume 2,1 fois la normale"
+  },
+  {
+   "ticker": "RBRK",
+   "name": "Rubrik",
+   "currency": "USD",
+   "price": 100.85,
+   "chg_1d": -0.136,
+   "rvol": 4.843,
+   "score": 32.21,
+   "breakout": false,
+   "triggers": [
+    "rvol",
+    "volume_accel"
+   ],
+   "reason": "le volume accélère depuis 2 séances, volume 4,8 fois la normale"
+  },
+  {
+   "ticker": "ALGM",
+   "name": "Allegro MicroSystems",
+   "currency": "USD",
+   "price": 31.42,
+   "chg_1d": 0.0775,
+   "rvol": 2.047,
+   "score": 30.89,
    "breakout": false,
    "triggers": [
     "rvol"
@@ -139,32 +127,18 @@
    "reason": "volume 2,0 fois la normale"
   },
   {
-   "ticker": "MSTR",
-   "name": "Strategy",
+   "ticker": "PAYC",
+   "name": "Paycom",
    "currency": "USD",
-   "price": 79.55,
-   "chg_1d": -0.0254,
-   "rvol": 2.372,
-   "score": 21.78,
+   "price": 237.42,
+   "chg_1d": -0.0087,
+   "rvol": 7.631,
+   "score": 21.67,
    "breakout": false,
    "triggers": [
     "rvol"
    ],
-   "reason": "volume 2,4 fois la normale"
-  },
-  {
-   "ticker": "ICHR",
-   "name": "Ichor Holdings",
-   "currency": "USD",
-   "price": 26.98,
-   "chg_1d": 0.0333,
-   "rvol": 2.017,
-   "score": 13.57,
-   "breakout": false,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "volume 2,0 fois la normale"
+   "reason": "volume 7,6 fois la normale"
   }
  ]
 }
