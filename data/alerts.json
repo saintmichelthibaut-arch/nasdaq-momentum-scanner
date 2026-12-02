@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-01T23:42:13+00:00",
+ "generated_at_utc": "2026-12-02T16:22:48+00:00",
  "market_date": {
   "US": "2026-12-01",
   "EU": "2026-12-01"
@@ -18,14 +18,14 @@
    "currency": "USD",
    "price": 227.22,
    "chg_1d": 0.1809,
-   "rvol": 2.228,
-   "score": 56.33,
+   "rvol": 2.24,
+   "score": 56.47,
    "breakout": true,
    "triggers": [
     "rvol",
     "breakout_volume"
    ],
-   "reason": "volume 2,2 fois la normale, cassure du plus haut 20 séances à 220,50"
+   "reason": "le volume accélère depuis 2 séances, volume 2,2 fois la normale, cassure du plus haut 20 séances à 220,50"
   },
   {
    "ticker": "PLAB",
@@ -33,13 +33,13 @@
    "currency": "USD",
    "price": 28.01,
    "chg_1d": 0.0432,
-   "rvol": 3.516,
-   "score": 49.13,
+   "rvol": 3.57,
+   "score": 49.16,
    "breakout": false,
    "triggers": [
     "rvol"
    ],
-   "reason": "volume 3,5 fois la normale"
+   "reason": "volume 3,6 fois la normale"
   },
   {
    "ticker": "ACLS",
@@ -48,7 +48,7 @@
    "price": 110.29,
    "chg_1d": 0.0337,
    "rvol": 2.531,
-   "score": 48.78,
+   "score": 48.79,
    "breakout": false,
    "triggers": [
     "rvol"
@@ -61,8 +61,8 @@
    "currency": "USD",
    "price": 299.72,
    "chg_1d": 0.0292,
-   "rvol": 2.055,
-   "score": 48.66,
+   "rvol": 2.057,
+   "score": 48.69,
    "breakout": false,
    "triggers": [
     "rvol"
@@ -75,13 +75,13 @@
    "currency": "USD",
    "price": 47.57,
    "chg_1d": 0.0292,
-   "rvol": 2.918,
-   "score": 44.58,
+   "rvol": 3.084,
+   "score": 45.31,
    "breakout": false,
    "triggers": [
     "rvol"
    ],
-   "reason": "le volume accélère depuis 2 séances, volume 2,9 fois la normale"
+   "reason": "le volume accélère depuis 2 séances, volume 3,1 fois la normale"
   },
   {
    "ticker": "MDB",
@@ -89,13 +89,13 @@
    "currency": "USD",
    "price": 336.0,
    "chg_1d": 0.0247,
-   "rvol": 2.089,
-   "score": 39.17,
+   "rvol": 2.192,
+   "score": 39.76,
    "breakout": false,
    "triggers": [
     "rvol"
    ],
-   "reason": "volume 2,1 fois la normale"
+   "reason": "volume 2,2 fois la normale"
   },
   {
    "ticker": "RBRK",
@@ -103,14 +103,14 @@
    "currency": "USD",
    "price": 100.85,
    "chg_1d": -0.136,
-   "rvol": 4.843,
-   "score": 32.21,
+   "rvol": 4.852,
+   "score": 32.2,
    "breakout": false,
    "triggers": [
     "rvol",
     "volume_accel"
    ],
-   "reason": "le volume accélère depuis 2 séances, volume 4,8 fois la normale"
+   "reason": "le volume accélère depuis 2 séances, volume 4,9 fois la normale"
   },
   {
    "ticker": "ALGM",
@@ -118,7 +118,7 @@
    "currency": "USD",
    "price": 31.42,
    "chg_1d": 0.0775,
-   "rvol": 2.047,
+   "rvol": 2.048,
    "score": 30.89,
    "breakout": false,
    "triggers": [
@@ -139,6 +139,20 @@
     "rvol"
    ],
    "reason": "volume 7,6 fois la normale"
+  },
+  {
+   "ticker": "CRDO",
+   "name": "Credo Technology",
+   "currency": "USD",
+   "price": 117.02,
+   "chg_1d": -0.0283,
+   "rvol": 2.1,
+   "score": 18.3,
+   "breakout": false,
+   "triggers": [
+    "rvol"
+   ],
+   "reason": "volume 2,1 fois la normale"
   }
  ]
 }
