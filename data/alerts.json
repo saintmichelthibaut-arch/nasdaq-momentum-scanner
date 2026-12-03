@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-03T04:49:23+00:00",
+ "generated_at_utc": "2026-12-03T20:42:22+00:00",
  "market_date": {
   "US": "2026-12-02",
-  "EU": "2026-12-02"
+  "EU": "2026-12-03"
  },
  "profile": "swing",
  "rules": {
@@ -18,7 +18,7 @@
    "currency": "USD",
    "price": 53.71,
    "chg_1d": 0.1291,
-   "rvol": 6.83,
+   "rvol": 6.835,
    "score": 80.25,
    "breakout": true,
    "triggers": [
@@ -49,8 +49,8 @@
    "currency": "USD",
    "price": 298.75,
    "chg_1d": -0.0032,
-   "rvol": 2.269,
-   "score": 57.47,
+   "rvol": 2.317,
+   "score": 57.67,
    "breakout": false,
    "triggers": [
     "rvol",
@@ -59,13 +59,27 @@
    "reason": "le volume accélère régulièrement, volume 2,3 fois la normale"
   },
   {
+   "ticker": "HO.PA",
+   "name": "Thales",
+   "currency": "EUR",
+   "price": 258.7,
+   "chg_1d": 0.0491,
+   "rvol": 2.059,
+   "score": 54.92,
+   "breakout": true,
+   "triggers": [
+    "rvol"
+   ],
+   "reason": "volume 2,1 fois la normale"
+  },
+  {
    "ticker": "CRDO",
    "name": "Credo Technology",
    "currency": "USD",
    "price": 113.02,
    "chg_1d": -0.0342,
-   "rvol": 2.184,
-   "score": 34.7,
+   "rvol": 2.191,
+   "score": 34.78,
    "breakout": false,
    "triggers": [
     "rvol"
@@ -78,8 +92,8 @@
    "currency": "USD",
    "price": 192.37,
    "chg_1d": -0.0109,
-   "rvol": 2.091,
-   "score": 23.99,
+   "rvol": 2.129,
+   "score": 24.24,
    "breakout": false,
    "triggers": [
     "rvol"
@@ -92,8 +106,8 @@
    "currency": "USD",
    "price": 270.88,
    "chg_1d": -0.1938,
-   "rvol": 6.366,
-   "score": 23.44,
+   "rvol": 6.41,
+   "score": 23.48,
    "breakout": false,
    "triggers": [
     "rvol",
