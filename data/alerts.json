@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-08T16:31:43+00:00",
+ "generated_at_utc": "2026-12-09T05:00:39+00:00",
  "market_date": {
-  "US": "2026-12-07",
-  "EU": "2026-12-07"
+  "US": "2026-12-08",
+  "EU": "2026-12-08"
  },
  "profile": "swing",
  "rules": {
@@ -13,116 +13,132 @@
  },
  "alerts": [
   {
-   "ticker": "S",
-   "name": "SentinelOne",
+   "ticker": "MOD",
+   "name": "Modine",
    "currency": "USD",
-   "price": 32.22,
-   "chg_1d": 0.0103,
-   "rvol": 2.508,
-   "score": 78.1,
+   "price": 204.57,
+   "chg_1d": 0.082,
+   "rvol": 2.173,
+   "score": 76.37,
+   "breakout": true,
+   "triggers": [
+    "score",
+    "rvol",
+    "volume_accel"
+   ],
+   "reason": "le volume accélère régulièrement, volume 2,2 fois la normale, plafond à 2,4 % (209,51), score passé de 64 à 76"
+  },
+  {
+   "ticker": "LDOS",
+   "name": "Leidos",
+   "currency": "USD",
+   "price": 142.33,
+   "chg_1d": 0.0325,
+   "rvol": 2.121,
+   "score": 69.23,
    "breakout": true,
    "triggers": [
     "rvol",
     "volume_accel"
    ],
-   "reason": "le volume accélère régulièrement, volume 2,5 fois la normale, plafond à 0,2 % (32,30)"
+   "reason": "le volume accélère depuis 4 séances, volume 2,1 fois la normale, plafond à 2,1 % (145,27)"
   },
   {
    "ticker": "RBLX",
    "name": "Roblox",
    "currency": "USD",
-   "price": 64.5,
-   "chg_1d": 0.0797,
-   "rvol": 2.692,
-   "score": 64.43,
+   "price": 68.43,
+   "chg_1d": 0.0609,
+   "rvol": 1.801,
+   "score": 63.32,
    "breakout": true,
    "triggers": [
-    "rvol"
+    "volume_accel"
    ],
-   "reason": "le volume accélère depuis 2 séances, volume 2,7 fois la normale"
+   "reason": "le volume accélère régulièrement"
   },
   {
-   "ticker": "MOD",
-   "name": "Modine",
+   "ticker": "FTNT",
+   "name": "Fortinet",
    "currency": "USD",
-   "price": 189.06,
-   "chg_1d": 0.3259,
-   "rvol": 4.035,
-   "score": 63.98,
+   "price": 184.56,
+   "chg_1d": 0.096,
+   "rvol": 1.916,
+   "score": 62.96,
+   "breakout": true,
+   "triggers": [
+    "breakout_volume"
+   ],
+   "reason": "cassure du plus haut 20 séances à 182,00"
+  },
+  {
+   "ticker": "IBM",
+   "name": "IBM",
+   "currency": "USD",
+   "price": 286.19,
+   "chg_1d": 0.0676,
+   "rvol": 1.832,
+   "score": 58.52,
+   "breakout": true,
+   "triggers": [
+    "breakout_volume"
+   ],
+   "reason": "cassure du plus haut 100 séances à 281,00"
+  },
+  {
+   "ticker": "EXTR",
+   "name": "Extreme Networks",
+   "currency": "USD",
+   "price": 30.59,
+   "chg_1d": 0.0945,
+   "rvol": 2.599,
+   "score": 57.54,
+   "breakout": true,
+   "triggers": [
+    "rvol",
+    "breakout_volume"
+   ],
+   "reason": "volume 2,6 fois la normale, cassure du plus haut 50 séances à 29,46"
+  },
+  {
+   "ticker": "BAH",
+   "name": "Booz Allen Hamilton",
+   "currency": "USD",
+   "price": 109.2,
+   "chg_1d": 0.033,
+   "rvol": 2.694,
+   "score": 51.94,
    "breakout": true,
    "triggers": [
     "rvol",
     "breakout_volume",
     "volume_accel"
    ],
-   "reason": "le volume accélère depuis 2 séances, volume 4,0 fois la normale, cassure du plus haut 20 séances à 150,72"
+   "reason": "le volume accélère depuis 5 séances, volume 2,7 fois la normale, cassure du plus haut 52 semaines à 107,32"
   },
   {
-   "ticker": "BAH",
-   "name": "Booz Allen Hamilton",
+   "ticker": "APP",
+   "name": "AppLovin",
    "currency": "USD",
-   "price": 105.71,
-   "chg_1d": 0.0314,
-   "rvol": 2.849,
-   "score": 56.56,
+   "price": 433.38,
+   "chg_1d": 0.114,
+   "rvol": 2.333,
+   "score": 44.14,
    "breakout": true,
    "triggers": [
     "rvol",
     "volume_accel"
    ],
-   "reason": "le volume accélère depuis 4 séances, volume 2,8 fois la normale"
+   "reason": "le volume accélère depuis 4 séances, volume 2,3 fois la normale, plafond à 1,1 % (438,21)"
   },
   {
-   "ticker": "SHOP",
-   "name": "Shopify",
+   "ticker": "ESTC",
+   "name": "Elastic",
    "currency": "USD",
-   "price": 147.02,
-   "chg_1d": 0.0378,
-   "rvol": 2.109,
-   "score": 42.07,
-   "breakout": false,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "volume 2,1 fois la normale"
-  },
-  {
-   "ticker": "TSLA",
-   "name": "Tesla",
-   "currency": "USD",
-   "price": 368.12,
-   "chg_1d": -0.1036,
-   "rvol": 2.294,
-   "score": 21.71,
-   "breakout": false,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "volume 2,3 fois la normale"
-  },
-  {
-   "ticker": "AI",
-   "name": "C3.ai",
-   "currency": "USD",
-   "price": 6.1,
-   "chg_1d": -0.0936,
-   "rvol": 2.032,
-   "score": 21.59,
-   "breakout": false,
-   "triggers": [
-    "rvol",
-    "volume_accel"
-   ],
-   "reason": "le volume accélère régulièrement, volume 2,0 fois la normale"
-  },
-  {
-   "ticker": "LEU",
-   "name": "Centrus Energy",
-   "currency": "USD",
-   "price": 74.59,
-   "chg_1d": -0.1067,
-   "rvol": 2.104,
-   "score": 6.27,
+   "price": 84.84,
+   "chg_1d": 0.0658,
+   "rvol": 2.137,
+   "score": 30.95,
    "breakout": false,
    "triggers": [
     "rvol"
