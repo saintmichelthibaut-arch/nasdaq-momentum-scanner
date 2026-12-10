@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-10T09:56:18+00:00",
+ "generated_at_utc": "2026-12-10T20:44:39+00:00",
  "market_date": {
   "US": "2026-12-09",
-  "EU": "2026-12-09"
+  "EU": "2026-12-10"
  },
  "profile": "swing",
  "rules": {
@@ -18,7 +18,7 @@
    "currency": "USD",
    "price": 140.05,
    "chg_1d": 0.3384,
-   "rvol": 7.028,
+   "rvol": 7.041,
    "score": 74.44,
    "breakout": true,
    "triggers": [
@@ -34,7 +34,7 @@
    "currency": "USD",
    "price": 251.0,
    "chg_1d": 0.227,
-   "rvol": 10.452,
+   "rvol": 10.457,
    "score": 57.48,
    "breakout": true,
    "triggers": [
@@ -65,8 +65,8 @@
    "currency": "USD",
    "price": 11.82,
    "chg_1d": 0.0944,
-   "rvol": 3.553,
-   "score": 20.34,
+   "rvol": 3.571,
+   "score": 20.36,
    "breakout": false,
    "triggers": [
     "rvol"
@@ -79,13 +79,13 @@
    "currency": "USD",
    "price": 19.5,
    "chg_1d": -0.2292,
-   "rvol": 7.633,
+   "rvol": 7.652,
    "score": 18.12,
    "breakout": false,
    "triggers": [
     "rvol"
    ],
-   "reason": "le volume accélère depuis 3 séances, volume 7,6 fois la normale"
+   "reason": "le volume accélère depuis 3 séances, volume 7,7 fois la normale"
   },
   {
    "ticker": "CAMT",
@@ -107,8 +107,8 @@
    "currency": "USD",
    "price": 208.1,
    "chg_1d": -0.0566,
-   "rvol": 3.267,
-   "score": 11.91,
+   "rvol": 3.331,
+   "score": 11.98,
    "breakout": false,
    "triggers": [
     "rvol"
