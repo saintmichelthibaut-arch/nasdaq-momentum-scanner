@@ -1,7 +1,7 @@
 {
- "generated_at_utc": "2026-12-09T18:48:31+00:00",
+ "generated_at_utc": "2026-12-10T09:00:11+00:00",
  "market_date": {
-  "US": "2026-12-08",
+  "US": "2026-12-09",
   "EU": "2026-12-09"
  },
  "profile": "swing",
@@ -13,137 +13,107 @@
  },
  "alerts": [
   {
-   "ticker": "MOD",
-   "name": "Modine",
+   "ticker": "AVAV",
+   "name": "AeroVironment",
    "currency": "USD",
-   "price": 204.57,
-   "chg_1d": 0.082,
-   "rvol": 2.173,
-   "score": 76.37,
-   "breakout": true,
-   "triggers": [
-    "score",
-    "rvol",
-    "volume_accel"
-   ],
-   "reason": "le volume accélère régulièrement, volume 2,2 fois la normale, plafond à 2,4 % (209,51), score passé de 64 à 76"
-  },
-  {
-   "ticker": "LDOS",
-   "name": "Leidos",
-   "currency": "USD",
-   "price": 142.33,
-   "chg_1d": 0.0325,
-   "rvol": 2.121,
-   "score": 69.23,
-   "breakout": true,
-   "triggers": [
-    "rvol",
-    "volume_accel"
-   ],
-   "reason": "le volume accélère depuis 4 séances, volume 2,1 fois la normale, plafond à 2,1 % (145,27)"
-  },
-  {
-   "ticker": "RBLX",
-   "name": "Roblox",
-   "currency": "USD",
-   "price": 68.43,
-   "chg_1d": 0.0609,
-   "rvol": 1.801,
-   "score": 63.32,
-   "breakout": true,
-   "triggers": [
-    "volume_accel"
-   ],
-   "reason": "le volume accélère régulièrement"
-  },
-  {
-   "ticker": "FTNT",
-   "name": "Fortinet",
-   "currency": "USD",
-   "price": 184.56,
-   "chg_1d": 0.096,
-   "rvol": 1.916,
-   "score": 62.96,
-   "breakout": true,
-   "triggers": [
-    "breakout_volume"
-   ],
-   "reason": "cassure du plus haut 20 séances à 182,00"
-  },
-  {
-   "ticker": "IBM",
-   "name": "IBM",
-   "currency": "USD",
-   "price": 286.19,
-   "chg_1d": 0.0676,
-   "rvol": 1.832,
-   "score": 58.52,
-   "breakout": true,
-   "triggers": [
-    "breakout_volume"
-   ],
-   "reason": "cassure du plus haut 100 séances à 281,00"
-  },
-  {
-   "ticker": "EXTR",
-   "name": "Extreme Networks",
-   "currency": "USD",
-   "price": 30.59,
-   "chg_1d": 0.0945,
-   "rvol": 2.599,
-   "score": 57.54,
-   "breakout": true,
-   "triggers": [
-    "rvol",
-    "breakout_volume"
-   ],
-   "reason": "volume 2,6 fois la normale, cassure du plus haut 50 séances à 29,46"
-  },
-  {
-   "ticker": "BAH",
-   "name": "Booz Allen Hamilton",
-   "currency": "USD",
-   "price": 109.2,
-   "chg_1d": 0.033,
-   "rvol": 2.694,
-   "score": 51.94,
+   "price": 140.05,
+   "chg_1d": 0.3384,
+   "rvol": 7.028,
+   "score": 74.44,
    "breakout": true,
    "triggers": [
     "rvol",
     "breakout_volume",
     "volume_accel"
    ],
-   "reason": "le volume accélère depuis 5 séances, volume 2,7 fois la normale, cassure du plus haut 52 semaines à 107,32"
+   "reason": "le volume accélère depuis 3 séances, volume 7,0 fois la normale, cassure du plus haut 20 séances à 127,67"
   },
   {
-   "ticker": "APP",
-   "name": "AppLovin",
+   "ticker": "MOD",
+   "name": "Modine",
    "currency": "USD",
-   "price": 433.38,
-   "chg_1d": 0.114,
-   "rvol": 2.333,
-   "score": 44.14,
+   "price": 251.0,
+   "chg_1d": 0.227,
+   "rvol": 10.452,
+   "score": 57.48,
    "breakout": true,
+   "triggers": [
+    "rvol",
+    "breakout_volume",
+    "volume_accel"
+   ],
+   "reason": "le volume accélère régulièrement, volume 10,5 fois la normale, cassure du plus haut 50 séances à 209,51"
+  },
+  {
+   "ticker": "SNPS",
+   "name": "Synopsys",
+   "currency": "USD",
+   "price": 457.33,
+   "chg_1d": 0.0894,
+   "rvol": 2.655,
+   "score": 56.62,
+   "breakout": false,
    "triggers": [
     "rvol",
     "volume_accel"
    ],
-   "reason": "le volume accélère depuis 4 séances, volume 2,3 fois la normale, plafond à 1,1 % (438,21)"
+   "reason": "le volume accélère depuis 2 séances, volume 2,7 fois la normale"
   },
   {
-   "ticker": "ESTC",
-   "name": "Elastic",
+   "ticker": "PL",
+   "name": "Planet Labs",
    "currency": "USD",
-   "price": 84.84,
-   "chg_1d": 0.0658,
-   "rvol": 2.137,
-   "score": 30.95,
+   "price": 11.82,
+   "chg_1d": 0.0944,
+   "rvol": 3.553,
+   "score": 20.34,
    "breakout": false,
    "triggers": [
     "rvol"
    ],
-   "reason": "volume 2,1 fois la normale"
+   "reason": "volume 3,6 fois la normale"
+  },
+  {
+   "ticker": "PLAB",
+   "name": "Photronics",
+   "currency": "USD",
+   "price": 19.5,
+   "chg_1d": -0.2292,
+   "rvol": 7.633,
+   "score": 18.12,
+   "breakout": false,
+   "triggers": [
+    "rvol"
+   ],
+   "reason": "le volume accélère depuis 3 séances, volume 7,6 fois la normale"
+  },
+  {
+   "ticker": "CAMT",
+   "name": "Camtek",
+   "currency": "USD",
+   "price": 87.5,
+   "chg_1d": -0.0884,
+   "rvol": 3.015,
+   "score": 13.12,
+   "breakout": false,
+   "triggers": [
+    "rvol"
+   ],
+   "reason": "volume 3,0 fois la normale"
+  },
+  {
+   "ticker": "ADBE",
+   "name": "Adobe",
+   "currency": "USD",
+   "price": 208.1,
+   "chg_1d": -0.0566,
+   "rvol": 3.267,
+   "score": 11.91,
+   "breakout": false,
+   "triggers": [
+    "rvol"
+   ],
+   "reason": "volume 3,3 fois la normale"
   }
  ]
 }
