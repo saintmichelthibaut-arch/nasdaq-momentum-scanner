@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-11T21:52:30+00:00",
+ "generated_at_utc": "2026-12-12T10:43:53+00:00",
  "market_date": {
   "US": "2026-12-11",
   "EU": "2026-12-11"
@@ -18,8 +18,8 @@
    "currency": "USD",
    "price": 161.28,
    "chg_1d": 0.1031,
-   "rvol": 11.384,
-   "score": 67.97,
+   "rvol": 11.437,
+   "score": 67.99,
    "breakout": true,
    "triggers": [
     "rvol",
@@ -33,13 +33,13 @@
    "currency": "USD",
    "price": 350.8,
    "chg_1d": 0.0872,
-   "rvol": 1.812,
-   "score": 64.17,
+   "rvol": 1.889,
+   "score": 64.56,
    "breakout": false,
    "triggers": [
     "volume_accel"
    ],
-   "reason": "le volume accélère régulièrement, plafond à 8,6 % (380,84)"
+   "reason": "le volume accélère depuis 4 séances, plafond à 8,6 % (380,84)"
   },
   {
    "ticker": "TDG",
@@ -47,8 +47,8 @@
    "currency": "USD",
    "price": 1285.67,
    "chg_1d": 0.019,
-   "rvol": 1.601,
-   "score": 60.18,
+   "rvol": 1.607,
+   "score": 60.31,
    "breakout": true,
    "triggers": [
     "volume_accel"
@@ -61,14 +61,28 @@
    "currency": "USD",
    "price": 11.85,
    "chg_1d": -0.0413,
-   "rvol": 4.244,
+   "rvol": 4.253,
    "score": 48.86,
    "breakout": false,
    "triggers": [
     "rvol",
     "volume_accel"
    ],
-   "reason": "le volume accélère régulièrement, volume 4,2 fois la normale"
+   "reason": "le volume accélère régulièrement, volume 4,3 fois la normale"
+  },
+  {
+   "ticker": "META",
+   "name": "Meta Platforms",
+   "currency": "USD",
+   "price": 687.34,
+   "chg_1d": 0.0585,
+   "rvol": 1.519,
+   "score": 44.92,
+   "breakout": true,
+   "triggers": [
+    "breakout_volume"
+   ],
+   "reason": "cassure du plus haut 20 séances à 673,42"
   },
   {
    "ticker": "AFRM",
@@ -76,7 +90,7 @@
    "currency": "USD",
    "price": 66.17,
    "chg_1d": 0.0735,
-   "rvol": 2.037,
+   "rvol": 2.038,
    "score": 40.33,
    "breakout": false,
    "triggers": [
@@ -90,14 +104,14 @@
    "currency": "USD",
    "price": 309.43,
    "chg_1d": -0.0648,
-   "rvol": 4.724,
+   "rvol": 4.763,
    "score": 36.38,
    "breakout": false,
    "triggers": [
     "rvol",
     "volume_accel"
    ],
-   "reason": "le volume accélère régulièrement, volume 4,7 fois la normale"
+   "reason": "le volume accélère régulièrement, volume 4,8 fois la normale"
   },
   {
    "ticker": "CIEN",
@@ -105,8 +119,8 @@
    "currency": "USD",
    "price": 243.01,
    "chg_1d": 0.0404,
-   "rvol": 3.329,
-   "score": 27.14,
+   "rvol": 3.341,
+   "score": 27.16,
    "breakout": false,
    "triggers": [
     "rvol",
@@ -120,8 +134,8 @@
    "currency": "USD",
    "price": 265.0,
    "chg_1d": -0.0515,
-   "rvol": 3.854,
-   "score": 24.11,
+   "rvol": 3.873,
+   "score": 24.14,
    "breakout": false,
    "triggers": [
     "rvol"
@@ -134,7 +148,7 @@
    "currency": "USD",
    "price": 31.48,
    "chg_1d": -0.0153,
-   "rvol": 3.401,
+   "rvol": 3.402,
    "score": 24.0,
    "breakout": false,
    "triggers": [
@@ -149,8 +163,8 @@
    "currency": "USD",
    "price": 252.0,
    "chg_1d": 0.0029,
-   "rvol": 2.535,
-   "score": 21.09,
+   "rvol": 2.55,
+   "score": 21.17,
    "breakout": false,
    "triggers": [
     "rvol"
@@ -163,8 +177,8 @@
    "currency": "USD",
    "price": 165.35,
    "chg_1d": -0.0519,
-   "rvol": 3.665,
-   "score": 20.52,
+   "rvol": 3.742,
+   "score": 20.64,
    "breakout": false,
    "triggers": [
     "rvol"
@@ -177,8 +191,8 @@
    "currency": "USD",
    "price": 75.55,
    "chg_1d": -0.055,
-   "rvol": 2.343,
-   "score": 11.4,
+   "rvol": 2.349,
+   "score": 11.44,
    "breakout": false,
    "triggers": [
     "rvol"
@@ -191,8 +205,8 @@
    "currency": "USD",
    "price": 225.93,
    "chg_1d": -0.031,
-   "rvol": 2.015,
-   "score": 8.26,
+   "rvol": 2.029,
+   "score": 8.34,
    "breakout": false,
    "triggers": [
     "rvol"
