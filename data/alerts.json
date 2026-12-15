@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-12T20:36:06+00:00",
+ "generated_at_utc": "2026-12-15T15:05:10+00:00",
  "market_date": {
-  "US": "2026-12-11",
-  "EU": "2026-12-11"
+  "US": "2026-12-14",
+  "EU": "2026-12-14"
  },
  "profile": "swing",
  "rules": {
@@ -13,205 +13,47 @@
  },
  "alerts": [
   {
+   "ticker": "LSCC",
+   "name": "Lattice Semiconductor",
+   "currency": "USD",
+   "price": 153.72,
+   "chg_1d": 0.0315,
+   "rvol": 2.561,
+   "score": 83.43,
+   "breakout": false,
+   "triggers": [
+    "score",
+    "rvol"
+   ],
+   "reason": "le volume accélère depuis 2 séances, volume 2,6 fois la normale, plafond à 1,3 % (155,74), score passé de 59 à 83"
+  },
+  {
    "ticker": "SHOP",
    "name": "Shopify",
    "currency": "USD",
-   "price": 161.28,
-   "chg_1d": 0.1031,
-   "rvol": 11.437,
-   "score": 67.99,
+   "price": 164.23,
+   "chg_1d": 0.0183,
+   "rvol": 1.489,
+   "score": 79.22,
    "breakout": true,
    "triggers": [
-    "rvol",
-    "breakout_volume"
+    "score"
    ],
-   "reason": "volume en hausse 3 séances d'affilée, volume 11,4 fois la normale, cassure du plus haut 20 séances à 157,27"
+   "reason": "le volume accélère régulièrement, score passé de 68 à 79"
   },
   {
-   "ticker": "AVGO",
-   "name": "Broadcom",
+   "ticker": "ORCL",
+   "name": "Oracle",
    "currency": "USD",
-   "price": 350.8,
-   "chg_1d": 0.0872,
-   "rvol": 1.889,
-   "score": 64.56,
-   "breakout": false,
-   "triggers": [
-    "volume_accel"
-   ],
-   "reason": "le volume accélère depuis 4 séances, plafond à 8,6 % (380,84)"
-  },
-  {
-   "ticker": "TDG",
-   "name": "TransDigm",
-   "currency": "USD",
-   "price": 1285.67,
-   "chg_1d": 0.019,
-   "rvol": 1.607,
-   "score": 60.31,
-   "breakout": true,
-   "triggers": [
-    "volume_accel"
-   ],
-   "reason": "le volume accélère régulièrement, plafond à 0,1 % (1 286,55)"
-  },
-  {
-   "ticker": "PL",
-   "name": "Planet Labs",
-   "currency": "USD",
-   "price": 11.85,
-   "chg_1d": -0.0413,
-   "rvol": 4.253,
-   "score": 48.86,
-   "breakout": false,
-   "triggers": [
-    "rvol",
-    "volume_accel"
-   ],
-   "reason": "le volume accélère régulièrement, volume 4,3 fois la normale"
-  },
-  {
-   "ticker": "META",
-   "name": "Meta Platforms",
-   "currency": "USD",
-   "price": 687.34,
-   "chg_1d": 0.0585,
-   "rvol": 1.519,
-   "score": 44.92,
-   "breakout": true,
-   "triggers": [
-    "breakout_volume"
-   ],
-   "reason": "cassure du plus haut 20 séances à 673,42"
-  },
-  {
-   "ticker": "AFRM",
-   "name": "Affirm",
-   "currency": "USD",
-   "price": 66.17,
-   "chg_1d": 0.0735,
-   "rvol": 2.038,
-   "score": 40.33,
+   "price": 98.6,
+   "chg_1d": 0.0146,
+   "rvol": 2.214,
+   "score": 23.88,
    "breakout": false,
    "triggers": [
     "rvol"
    ],
-   "reason": "volume 2,0 fois la normale"
-  },
-  {
-   "ticker": "NET",
-   "name": "Cloudflare",
-   "currency": "USD",
-   "price": 309.43,
-   "chg_1d": -0.0648,
-   "rvol": 4.763,
-   "score": 36.38,
-   "breakout": false,
-   "triggers": [
-    "rvol",
-    "volume_accel"
-   ],
-   "reason": "le volume accélère régulièrement, volume 4,8 fois la normale"
-  },
-  {
-   "ticker": "CIEN",
-   "name": "Ciena",
-   "currency": "USD",
-   "price": 243.01,
-   "chg_1d": 0.0404,
-   "rvol": 3.341,
-   "score": 27.16,
-   "breakout": false,
-   "triggers": [
-    "rvol",
-    "volume_accel"
-   ],
-   "reason": "le volume accélère depuis 4 séances, volume 3,3 fois la normale"
-  },
-  {
-   "ticker": "SNOW",
-   "name": "Snowflake",
-   "currency": "USD",
-   "price": 265.0,
-   "chg_1d": -0.0515,
-   "rvol": 3.873,
-   "score": 24.14,
-   "breakout": false,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "volume 3,9 fois la normale"
-  },
-  {
-   "ticker": "SYM",
-   "name": "Symbotic",
-   "currency": "USD",
-   "price": 31.48,
-   "chg_1d": -0.0153,
-   "rvol": 3.402,
-   "score": 24.0,
-   "breakout": false,
-   "triggers": [
-    "rvol",
-    "volume_accel"
-   ],
-   "reason": "le volume accélère depuis 3 séances, volume 3,4 fois la normale"
-  },
-  {
-   "ticker": "NXPI",
-   "name": "NXP Semiconductors",
-   "currency": "USD",
-   "price": 252.0,
-   "chg_1d": 0.0029,
-   "rvol": 2.55,
-   "score": 21.17,
-   "breakout": false,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "volume en hausse 3 séances d'affilée, volume 2,5 fois la normale"
-  },
-  {
-   "ticker": "DDOG",
-   "name": "Datadog",
-   "currency": "USD",
-   "price": 165.35,
-   "chg_1d": -0.0519,
-   "rvol": 3.742,
-   "score": 20.64,
-   "breakout": false,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "volume 3,7 fois la normale"
-  },
-  {
-   "ticker": "NOW",
-   "name": "ServiceNow",
-   "currency": "USD",
-   "price": 75.55,
-   "chg_1d": -0.055,
-   "rvol": 2.349,
-   "score": 11.44,
-   "breakout": false,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "volume en hausse 3 séances d'affilée, volume 2,3 fois la normale"
-  },
-  {
-   "ticker": "CEG",
-   "name": "Constellation Energy",
-   "currency": "USD",
-   "price": 225.93,
-   "chg_1d": -0.031,
-   "rvol": 2.029,
-   "score": 8.34,
-   "breakout": false,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "volume 2,0 fois la normale"
+   "reason": "volume 2,2 fois la normale"
   }
  ]
 }
