@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-15T15:40:22+00:00",
+ "generated_at_utc": "2026-12-16T01:00:46+00:00",
  "market_date": {
-  "US": "2026-12-14",
-  "EU": "2026-12-14"
+  "US": "2026-12-15",
+  "EU": "2026-12-15"
  },
  "profile": "swing",
  "rules": {
@@ -13,47 +13,174 @@
  },
  "alerts": [
   {
-   "ticker": "LSCC",
-   "name": "Lattice Semiconductor",
+   "ticker": "TDG",
+   "name": "TransDigm",
    "currency": "USD",
-   "price": 153.72,
-   "chg_1d": 0.0315,
-   "rvol": 2.561,
-   "score": 83.43,
+   "price": 1249.27,
+   "chg_1d": -0.0064,
+   "rvol": 2.671,
+   "score": 60.67,
    "breakout": false,
    "triggers": [
-    "score",
     "rvol"
    ],
-   "reason": "le volume accélère depuis 2 séances, volume 2,6 fois la normale, plafond à 1,3 % (155,74), score passé de 59 à 83"
+   "reason": "volume 2,7 fois la normale, plafond à 4,4 % (1 304,02)"
   },
   {
-   "ticker": "SHOP",
-   "name": "Shopify",
+   "ticker": "ATI",
+   "name": "ATI",
    "currency": "USD",
-   "price": 164.23,
-   "chg_1d": 0.0183,
-   "rvol": 1.489,
-   "score": 79.22,
+   "price": 202.79,
+   "chg_1d": -0.0104,
+   "rvol": 2.404,
+   "score": 57.98,
+   "breakout": false,
+   "triggers": [
+    "rvol"
+   ],
+   "reason": "volume 2,4 fois la normale, plafond à 4,5 % (211,99)"
+  },
+  {
+   "ticker": "IRDM",
+   "name": "Iridium",
+   "currency": "USD",
+   "price": 48.11,
+   "chg_1d": 0.045,
+   "rvol": 5.607,
+   "score": 57.51,
    "breakout": true,
    "triggers": [
-    "score"
+    "rvol",
+    "breakout_volume"
    ],
-   "reason": "le volume accélère régulièrement, score passé de 68 à 79"
+   "reason": "volume en hausse 3 séances d'affilée, volume 5,6 fois la normale, cassure du plus haut 20 séances à 46,80"
+  },
+  {
+   "ticker": "NET",
+   "name": "Cloudflare",
+   "currency": "USD",
+   "price": 343.75,
+   "chg_1d": 0.1034,
+   "rvol": 3.421,
+   "score": 48.19,
+   "breakout": false,
+   "triggers": [
+    "rvol"
+   ],
+   "reason": "le volume accélère régulièrement, volume 3,4 fois la normale"
   },
   {
    "ticker": "ORCL",
    "name": "Oracle",
    "currency": "USD",
-   "price": 98.6,
-   "chg_1d": 0.0146,
-   "rvol": 2.214,
-   "score": 23.88,
+   "price": 108.36,
+   "chg_1d": 0.099,
+   "rvol": 2.785,
+   "score": 44.22,
+   "breakout": false,
+   "triggers": [
+    "rvol",
+    "volume_accel"
+   ],
+   "reason": "le volume accélère depuis 2 séances, volume 2,8 fois la normale"
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "currency": "USD",
+   "price": 366.24,
+   "chg_1d": 0.0101,
+   "rvol": 5.475,
+   "score": 40.14,
    "breakout": false,
    "triggers": [
     "rvol"
    ],
-   "reason": "volume 2,2 fois la normale"
+   "reason": "volume 5,5 fois la normale"
+  },
+  {
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "currency": "USD",
+   "price": 743.75,
+   "chg_1d": 0.0055,
+   "rvol": 2.008,
+   "score": 30.86,
+   "breakout": false,
+   "triggers": [
+    "rvol"
+   ],
+   "reason": "volume 2,0 fois la normale"
+  },
+  {
+   "ticker": "JBL",
+   "name": "Jabil",
+   "currency": "USD",
+   "price": 237.82,
+   "chg_1d": 0.0186,
+   "rvol": 2.048,
+   "score": 25.31,
+   "breakout": false,
+   "triggers": [
+    "rvol"
+   ],
+   "reason": "volume 2,0 fois la normale"
+  },
+  {
+   "ticker": "TOST",
+   "name": "Toast",
+   "currency": "USD",
+   "price": 31.05,
+   "chg_1d": -0.0431,
+   "rvol": 3.115,
+   "score": 19.43,
+   "breakout": false,
+   "triggers": [
+    "rvol"
+   ],
+   "reason": "volume 3,1 fois la normale"
+  },
+  {
+   "ticker": "BBAI",
+   "name": "BigBear.ai",
+   "currency": "USD",
+   "price": 1.5407,
+   "chg_1d": -0.031,
+   "rvol": 2.893,
+   "score": 17.58,
+   "breakout": false,
+   "triggers": [
+    "rvol"
+   ],
+   "reason": "le volume accélère régulièrement, volume 2,9 fois la normale"
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "currency": "USD",
+   "price": 119.13,
+   "chg_1d": -0.0363,
+   "rvol": 5.917,
+   "score": 14.57,
+   "breakout": false,
+   "triggers": [
+    "rvol"
+   ],
+   "reason": "volume 5,9 fois la normale"
+  },
+  {
+   "ticker": "RDW",
+   "name": "Redwire",
+   "currency": "USD",
+   "price": 5.84,
+   "chg_1d": -0.055,
+   "rvol": 2.498,
+   "score": 11.89,
+   "breakout": false,
+   "triggers": [
+    "rvol"
+   ],
+   "reason": "volume en hausse 3 séances d'affilée, volume 2,5 fois la normale"
   }
  ]
 }
