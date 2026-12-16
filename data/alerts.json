@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-16T09:37:13+00:00",
+ "generated_at_utc": "2026-12-16T15:54:42+00:00",
  "market_date": {
   "US": "2026-12-15",
   "EU": "2026-12-15"
@@ -16,45 +16,59 @@
    "ticker": "IRDM",
    "name": "Iridium",
    "currency": "USD",
-   "price": 48.11,
-   "chg_1d": 0.045,
-   "rvol": 5.589,
-   "score": 57.49,
+   "price": 48.09,
+   "chg_1d": 0.0482,
+   "rvol": 6.299,
+   "score": 59.01,
    "breakout": true,
    "triggers": [
     "rvol",
     "breakout_volume"
    ],
-   "reason": "volume en hausse 3 séances d'affilée, volume 5,6 fois la normale, cassure du plus haut 20 séances à 46,80"
+   "reason": "volume en hausse 3 séances d'affilée, volume 6,3 fois la normale, cassure du plus haut 20 séances à 46,64"
   },
   {
    "ticker": "ORCL",
    "name": "Oracle",
    "currency": "USD",
-   "price": 108.36,
-   "chg_1d": 0.099,
-   "rvol": 2.785,
-   "score": 44.22,
+   "price": 108.32,
+   "chg_1d": 0.0986,
+   "rvol": 2.982,
+   "score": 45.11,
    "breakout": false,
    "triggers": [
     "rvol",
     "volume_accel"
    ],
-   "reason": "le volume accélère depuis 2 séances, volume 2,8 fois la normale"
+   "reason": "le volume accélère depuis 2 séances, volume 3,0 fois la normale"
   },
   {
    "ticker": "NET",
    "name": "Cloudflare",
    "currency": "USD",
-   "price": 343.75,
-   "chg_1d": 0.1034,
-   "rvol": 2.058,
-   "score": 40.26,
+   "price": 343.54,
+   "chg_1d": 0.1027,
+   "rvol": 2.217,
+   "score": 41.36,
    "breakout": false,
    "triggers": [
     "rvol"
    ],
-   "reason": "volume 2,1 fois la normale"
+   "reason": "volume 2,2 fois la normale"
+  },
+  {
+   "ticker": "APPF",
+   "name": "AppFolio",
+   "currency": "USD",
+   "price": 198.33,
+   "chg_1d": -0.0255,
+   "rvol": 2.182,
+   "score": 13.99,
+   "breakout": false,
+   "triggers": [
+    "rvol"
+   ],
+   "reason": "volume 2,2 fois la normale"
   }
  ]
 }
