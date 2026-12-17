@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-17T11:35:39+00:00",
+ "generated_at_utc": "2026-12-17T23:48:22+00:00",
  "market_date": {
-  "US": "2026-12-16",
-  "EU": "2026-12-16"
+  "US": "2026-12-17",
+  "EU": "2026-12-17"
  },
  "profile": "swing",
  "rules": {
@@ -13,35 +13,19 @@
  },
  "alerts": [
   {
-   "ticker": "SHOP",
-   "name": "Shopify",
-   "currency": "USD",
-   "price": 168.26,
-   "chg_1d": -0.0015,
-   "rvol": 2.074,
-   "score": 79.18,
-   "breakout": true,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "volume 2,1 fois la normale, plafond à 7,5 % (180,88)"
-  },
-  {
    "ticker": "JBL",
    "name": "Jabil",
    "currency": "USD",
-   "price": 287.42,
-   "chg_1d": 0.2099,
-   "rvol": 4.006,
-   "score": 76.72,
+   "price": 308.0,
+   "chg_1d": 0.0716,
+   "rvol": 2.266,
+   "score": 77.5,
    "breakout": true,
    "triggers": [
-    "score",
     "rvol",
-    "breakout_volume",
     "volume_accel"
    ],
-   "reason": "le volume accélère depuis 2 séances, volume 4,0 fois la normale, cassure du plus haut 20 séances à 263,12, score passé de 24 à 77"
+   "reason": "le volume accélère régulièrement, volume 2,3 fois la normale, plafond à 7,7 % (331,58)"
   },
   {
    "ticker": "IRDM",
@@ -59,74 +43,103 @@
    "reason": "le volume accélère depuis 4 séances, volume 13,2 fois la normale, plafond à 2,1 % (49,47)"
   },
   {
-   "ticker": "LSCC",
-   "name": "Lattice Semiconductor",
+   "ticker": "CSCO",
+   "name": "Cisco Systems",
    "currency": "USD",
-   "price": 170.5,
-   "chg_1d": 0.0847,
-   "rvol": 1.602,
-   "score": 58.87,
+   "price": 125.22,
+   "chg_1d": 0.0422,
+   "rvol": 1.592,
+   "score": 54.37,
    "breakout": true,
    "triggers": [
     "breakout_volume"
    ],
-   "reason": "cassure du plus haut 52 semaines à 163,19"
+   "reason": "cassure du plus haut 100 séances à 124,49"
   },
   {
-   "ticker": "FLNC",
-   "name": "Fluence Energy",
+   "ticker": "EXTR",
+   "name": "Extreme Networks",
    "currency": "USD",
-   "price": 6.26,
-   "chg_1d": 0.1614,
-   "rvol": 1.544,
-   "score": 55.16,
+   "price": 32.58,
+   "chg_1d": 0.0871,
+   "rvol": 1.624,
+   "score": 53.92,
    "breakout": true,
    "triggers": [
     "breakout_volume"
    ],
-   "reason": "volume en hausse 3 séances d'affilée, cassure du plus haut 20 séances à 5,97"
+   "reason": "volume en hausse 3 séances d'affilée, cassure du plus haut 100 séances à 32,41"
   },
   {
-   "ticker": "CGNX",
-   "name": "Cognex",
+   "ticker": "VIAV",
+   "name": "Viavi Solutions",
    "currency": "USD",
-   "price": 47.37,
-   "chg_1d": 0.0343,
-   "rvol": 2.558,
-   "score": 22.48,
+   "price": 36.94,
+   "chg_1d": 0.1103,
+   "rvol": 1.546,
+   "score": 51.76,
+   "breakout": true,
+   "triggers": [
+    "breakout_volume"
+   ],
+   "reason": "cassure du plus haut 20 séances à 34,49"
+  },
+  {
+   "ticker": "ARM",
+   "name": "Arm Holdings",
+   "currency": "USD",
+   "price": 192.6,
+   "chg_1d": 0.1277,
+   "rvol": 2.187,
+   "score": 50.64,
+   "breakout": true,
+   "triggers": [
+    "rvol",
+    "breakout_volume"
+   ],
+   "reason": "le volume accélère depuis 4 séances, volume 2,2 fois la normale, cassure du plus haut 20 séances à 191,65"
+  },
+  {
+   "ticker": "ICHR",
+   "name": "Ichor Holdings",
+   "currency": "USD",
+   "price": 32.85,
+   "chg_1d": 0.1132,
+   "rvol": 2.042,
+   "score": 34.3,
    "breakout": false,
    "triggers": [
     "rvol"
    ],
-   "reason": "le volume accélère depuis 4 séances, volume 2,6 fois la normale"
+   "reason": "volume 2,0 fois la normale"
   },
   {
-   "ticker": "RKLB",
-   "name": "Rocket Lab",
+   "ticker": "IPGP",
+   "name": "IPG Photonics",
    "currency": "USD",
-   "price": 53.79,
-   "chg_1d": -0.0566,
-   "rvol": 3.083,
-   "score": 18.44,
+   "price": 69.04,
+   "chg_1d": 0.0006,
+   "rvol": 2.311,
+   "score": 31.48,
    "breakout": false,
    "triggers": [
     "rvol"
    ],
-   "reason": "le volume accélère depuis 3 séances, volume 3,1 fois la normale"
+   "reason": "volume 2,3 fois la normale"
   },
   {
-   "ticker": "NOC",
-   "name": "Northrop Grumman",
+   "ticker": "ONTO",
+   "name": "Onto Innovation",
    "currency": "USD",
-   "price": 544.36,
-   "chg_1d": -0.0252,
-   "rvol": 2.411,
-   "score": 13.69,
+   "price": 194.26,
+   "chg_1d": 0.1059,
+   "rvol": 2.097,
+   "score": 28.05,
    "breakout": false,
    "triggers": [
     "rvol"
    ],
-   "reason": "volume 2,4 fois la normale, plafond à 9,5 % (596,03)"
+   "reason": "volume 2,1 fois la normale"
   }
  ]
 }
