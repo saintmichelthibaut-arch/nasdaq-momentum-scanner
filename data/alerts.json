@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-17T01:54:44+00:00",
+ "generated_at_utc": "2026-12-17T11:35:39+00:00",
  "market_date": {
   "US": "2026-12-16",
   "EU": "2026-12-16"
@@ -13,13 +13,27 @@
  },
  "alerts": [
   {
+   "ticker": "SHOP",
+   "name": "Shopify",
+   "currency": "USD",
+   "price": 168.26,
+   "chg_1d": -0.0015,
+   "rvol": 2.074,
+   "score": 79.18,
+   "breakout": true,
+   "triggers": [
+    "rvol"
+   ],
+   "reason": "volume 2,1 fois la normale, plafond à 7,5 % (180,88)"
+  },
+  {
    "ticker": "JBL",
    "name": "Jabil",
    "currency": "USD",
-   "price": 287.43,
+   "price": 287.42,
    "chg_1d": 0.2099,
-   "rvol": 5.741,
-   "score": 78.6,
+   "rvol": 4.006,
+   "score": 76.72,
    "breakout": true,
    "triggers": [
     "score",
@@ -27,7 +41,7 @@
     "breakout_volume",
     "volume_accel"
    ],
-   "reason": "le volume accélère depuis 2 séances, volume 5,7 fois la normale, cassure du plus haut 20 séances à 263,12, score passé de 24 à 79"
+   "reason": "le volume accélère depuis 2 séances, volume 4,0 fois la normale, cassure du plus haut 20 séances à 263,12, score passé de 24 à 77"
   },
   {
    "ticker": "IRDM",
@@ -35,114 +49,56 @@
    "currency": "USD",
    "price": 48.46,
    "chg_1d": 0.0077,
-   "rvol": 8.043,
+   "rvol": 13.211,
    "score": 72.98,
    "breakout": true,
    "triggers": [
     "rvol",
     "volume_accel"
    ],
-   "reason": "le volume accélère depuis 4 séances, volume 8,0 fois la normale, plafond à 2,1 % (49,47)"
+   "reason": "le volume accélère depuis 4 séances, volume 13,2 fois la normale, plafond à 2,1 % (49,47)"
   },
   {
-   "ticker": "TSLA",
-   "name": "Tesla",
+   "ticker": "LSCC",
+   "name": "Lattice Semiconductor",
    "currency": "USD",
-   "price": 363.44,
-   "chg_1d": -0.0075,
-   "rvol": 2.727,
-   "score": 31.38,
-   "breakout": false,
+   "price": 170.5,
+   "chg_1d": 0.0847,
+   "rvol": 1.602,
+   "score": 58.87,
+   "breakout": true,
    "triggers": [
-    "rvol"
+    "breakout_volume"
    ],
-   "reason": "volume 2,7 fois la normale"
+   "reason": "cassure du plus haut 52 semaines à 163,19"
   },
   {
-   "ticker": "TWLO",
-   "name": "Twilio",
+   "ticker": "FLNC",
+   "name": "Fluence Energy",
    "currency": "USD",
-   "price": 179.07,
-   "chg_1d": 0.0136,
-   "rvol": 3.173,
-   "score": 28.75,
-   "breakout": false,
+   "price": 6.26,
+   "chg_1d": 0.1614,
+   "rvol": 1.544,
+   "score": 55.16,
+   "breakout": true,
    "triggers": [
-    "rvol"
+    "breakout_volume"
    ],
-   "reason": "volume 3,2 fois la normale"
-  },
-  {
-   "ticker": "AI",
-   "name": "C3.ai",
-   "currency": "USD",
-   "price": 4.63,
-   "chg_1d": 0.0131,
-   "rvol": 2.278,
-   "score": 26.03,
-   "breakout": false,
-   "triggers": [
-    "rvol",
-    "volume_accel"
-   ],
-   "reason": "le volume accélère régulièrement, volume 2,3 fois la normale"
-  },
-  {
-   "ticker": "GD",
-   "name": "General Dynamics",
-   "currency": "USD",
-   "price": 359.0,
-   "chg_1d": -0.0128,
-   "rvol": 2.913,
-   "score": 25.55,
-   "breakout": false,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "volume 2,9 fois la normale, plafond à 7,7 % (386,60)"
-  },
-  {
-   "ticker": "APPF",
-   "name": "AppFolio",
-   "currency": "USD",
-   "price": 201.64,
-   "chg_1d": 0.0167,
-   "rvol": 2.078,
-   "score": 22.52,
-   "breakout": false,
-   "triggers": [
-    "rvol",
-    "volume_accel"
-   ],
-   "reason": "le volume accélère depuis 2 séances, volume 2,1 fois la normale"
+   "reason": "volume en hausse 3 séances d'affilée, cassure du plus haut 20 séances à 5,97"
   },
   {
    "ticker": "CGNX",
    "name": "Cognex",
    "currency": "USD",
-   "price": 47.33,
-   "chg_1d": 0.0334,
-   "rvol": 2.285,
-   "score": 20.74,
+   "price": 47.37,
+   "chg_1d": 0.0343,
+   "rvol": 2.558,
+   "score": 22.48,
    "breakout": false,
    "triggers": [
     "rvol"
    ],
-   "reason": "le volume accélère depuis 4 séances, volume 2,3 fois la normale"
-  },
-  {
-   "ticker": "MA",
-   "name": "Mastercard",
-   "currency": "USD",
-   "price": 642.28,
-   "chg_1d": 0.0038,
-   "rvol": 2.036,
-   "score": 20.09,
-   "breakout": false,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "volume 2,0 fois la normale, plafond à 6,2 % (682,16)"
+   "reason": "le volume accélère depuis 4 séances, volume 2,6 fois la normale"
   },
   {
    "ticker": "RKLB",
@@ -150,83 +106,27 @@
    "currency": "USD",
    "price": 53.79,
    "chg_1d": -0.0566,
-   "rvol": 4.209,
-   "score": 19.02,
+   "rvol": 3.083,
+   "score": 18.44,
    "breakout": false,
    "triggers": [
     "rvol"
    ],
-   "reason": "le volume accélère depuis 3 séances, volume 4,2 fois la normale"
-  },
-  {
-   "ticker": "NVDA",
-   "name": "NVIDIA",
-   "currency": "USD",
-   "price": 123.06,
-   "chg_1d": 0.0322,
-   "rvol": 5.496,
-   "score": 17.72,
-   "breakout": false,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "volume 5,5 fois la normale"
-  },
-  {
-   "ticker": "UBER",
-   "name": "Uber",
-   "currency": "USD",
-   "price": 58.295,
-   "chg_1d": 0.0119,
-   "rvol": 2.735,
-   "score": 15.96,
-   "breakout": false,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "le volume accélère depuis 2 séances, volume 2,7 fois la normale"
-  },
-  {
-   "ticker": "OKLO",
-   "name": "Oklo",
-   "currency": "USD",
-   "price": 18.61,
-   "chg_1d": 0.0208,
-   "rvol": 2.004,
-   "score": 14.71,
-   "breakout": false,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "volume 2,0 fois la normale"
+   "reason": "le volume accélère depuis 3 séances, volume 3,1 fois la normale"
   },
   {
    "ticker": "NOC",
    "name": "Northrop Grumman",
    "currency": "USD",
-   "price": 544.87,
-   "chg_1d": -0.0242,
-   "rvol": 2.385,
-   "score": 13.7,
+   "price": 544.36,
+   "chg_1d": -0.0252,
+   "rvol": 2.411,
+   "score": 13.69,
    "breakout": false,
    "triggers": [
     "rvol"
    ],
-   "reason": "volume 2,4 fois la normale, plafond à 9,4 % (596,03)"
-  },
-  {
-   "ticker": "MSFT",
-   "name": "Microsoft",
-   "currency": "USD",
-   "price": 421.87,
-   "chg_1d": -0.001,
-   "rvol": 2.375,
-   "score": 12.19,
-   "breakout": false,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "volume en hausse 4 séances d'affilée, volume 2,4 fois la normale"
+   "reason": "volume 2,4 fois la normale, plafond à 9,5 % (596,03)"
   }
  ]
 }
