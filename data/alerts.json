@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-18T00:58:08+00:00",
+ "generated_at_utc": "2026-12-18T11:09:22+00:00",
  "market_date": {
   "US": "2026-12-17",
   "EU": "2026-12-17"
@@ -18,8 +18,8 @@
    "currency": "USD",
    "price": 308.0,
    "chg_1d": 0.0716,
-   "rvol": 2.266,
-   "score": 77.5,
+   "rvol": 2.267,
+   "score": 77.52,
    "breakout": true,
    "triggers": [
     "rvol",
@@ -28,28 +28,13 @@
    "reason": "le volume accélère régulièrement, volume 2,3 fois la normale, plafond à 7,7 % (331,58)"
   },
   {
-   "ticker": "IRDM",
-   "name": "Iridium",
-   "currency": "USD",
-   "price": 48.46,
-   "chg_1d": 0.0077,
-   "rvol": 13.211,
-   "score": 72.98,
-   "breakout": true,
-   "triggers": [
-    "rvol",
-    "volume_accel"
-   ],
-   "reason": "le volume accélère depuis 4 séances, volume 13,2 fois la normale, plafond à 2,1 % (49,47)"
-  },
-  {
    "ticker": "CSCO",
    "name": "Cisco Systems",
    "currency": "USD",
    "price": 125.22,
    "chg_1d": 0.0422,
-   "rvol": 1.592,
-   "score": 54.37,
+   "rvol": 1.732,
+   "score": 55.75,
    "breakout": true,
    "triggers": [
     "breakout_volume"
@@ -62,8 +47,8 @@
    "currency": "USD",
    "price": 32.58,
    "chg_1d": 0.0871,
-   "rvol": 1.624,
-   "score": 53.92,
+   "rvol": 1.625,
+   "score": 53.93,
    "breakout": true,
    "triggers": [
     "breakout_volume"
@@ -90,8 +75,8 @@
    "currency": "USD",
    "price": 192.6,
    "chg_1d": 0.1277,
-   "rvol": 2.187,
-   "score": 50.64,
+   "rvol": 2.199,
+   "score": 50.74,
    "breakout": true,
    "triggers": [
     "rvol",
@@ -105,8 +90,8 @@
    "currency": "USD",
    "price": 32.85,
    "chg_1d": 0.1132,
-   "rvol": 2.042,
-   "score": 34.3,
+   "rvol": 2.044,
+   "score": 34.31,
    "breakout": false,
    "triggers": [
     "rvol"
@@ -133,8 +118,8 @@
    "currency": "USD",
    "price": 194.26,
    "chg_1d": 0.1059,
-   "rvol": 2.097,
-   "score": 28.05,
+   "rvol": 2.1,
+   "score": 28.06,
    "breakout": false,
    "triggers": [
     "rvol"
