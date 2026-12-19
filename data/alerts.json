@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-18T23:51:04+00:00",
+ "generated_at_utc": "2026-12-19T00:52:33+00:00",
  "market_date": {
   "US": "2026-12-18",
   "EU": "2026-12-18"
@@ -622,7 +622,7 @@
    "price": 49.33,
    "chg_1d": 0.0028,
    "rvol": 2.232,
-   "score": 36.37,
+   "score": 36.38,
    "breakout": false,
    "triggers": [
     "rvol"
