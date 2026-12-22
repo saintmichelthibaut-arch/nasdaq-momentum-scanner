@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-22T02:21:19+00:00",
+ "generated_at_utc": "2026-12-22T02:51:17+00:00",
  "market_date": {
   "US": "2026-12-21",
   "EU": "2026-12-21"
@@ -33,28 +33,43 @@
    "currency": "USD",
    "price": 32.83,
    "chg_1d": 0.1675,
-   "rvol": 5.962,
-   "score": 69.57,
+   "rvol": 3.473,
+   "score": 66.99,
    "breakout": true,
    "triggers": [
     "rvol",
-    "breakout_volume"
+    "breakout_volume",
+    "volume_accel"
    ],
-   "reason": "le volume accélère depuis 4 séances, volume 6,0 fois la normale, cassure du plus haut 20 séances à 31,36"
+   "reason": "le volume accélère depuis 4 séances, volume 3,5 fois la normale, cassure du plus haut 20 séances à 31,36"
   },
   {
-   "ticker": "NVDA",
-   "name": "NVIDIA",
+   "ticker": "RBLX",
+   "name": "Roblox",
    "currency": "USD",
-   "price": 141.475,
-   "chg_1d": 0.0018,
-   "rvol": 2.018,
-   "score": 44.02,
+   "price": 78.08,
+   "chg_1d": 0.0867,
+   "rvol": 1.716,
+   "score": 43.1,
+   "breakout": true,
+   "triggers": [
+    "breakout_volume"
+   ],
+   "reason": "cassure du plus haut 100 séances à 74,37"
+  },
+  {
+   "ticker": "SOUN",
+   "name": "SoundHound AI",
+   "currency": "USD",
+   "price": 2.83,
+   "chg_1d": 0.0404,
+   "rvol": 1.513,
+   "score": 41.58,
    "breakout": false,
    "triggers": [
-    "rvol"
+    "volume_accel"
    ],
-   "reason": "volume 2,0 fois la normale"
+   "reason": "le volume accélère depuis 3 séances"
   }
  ]
 }
