@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-23T00:41:45+00:00",
+ "generated_at_utc": "2026-12-23T01:43:50+00:00",
  "market_date": {
   "US": "2026-12-22",
   "EU": "2026-12-22"
@@ -26,6 +26,35 @@
     "volume_accel"
    ],
    "reason": "le volume accélère depuis 4 séances, volume 13,2 fois la normale, plafond à 2,1 % (49,47)"
+  },
+  {
+   "ticker": "U",
+   "name": "Unity Software",
+   "currency": "USD",
+   "price": 51.47,
+   "chg_1d": -0.0491,
+   "rvol": 2.32,
+   "score": 67.14,
+   "breakout": false,
+   "triggers": [
+    "rvol",
+    "volume_accel"
+   ],
+   "reason": "le volume accélère depuis 3 séances, volume 2,3 fois la normale, plafond à 9,2 % (56,21)"
+  },
+  {
+   "ticker": "CLS",
+   "name": "Celestica",
+   "currency": "USD",
+   "price": 226.41,
+   "chg_1d": -0.0697,
+   "rvol": 3.196,
+   "score": 37.81,
+   "breakout": false,
+   "triggers": [
+    "rvol"
+   ],
+   "reason": "volume 3,2 fois la normale"
   }
  ]
 }
