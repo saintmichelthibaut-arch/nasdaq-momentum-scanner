@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-24T01:50:15+00:00",
+ "generated_at_utc": "2026-12-24T12:17:51+00:00",
  "market_date": {
   "US": "2026-12-23",
   "EU": "2026-12-23"
@@ -26,20 +26,6 @@
     "volume_accel"
    ],
    "reason": "le volume accélère depuis 4 séances, volume 13,2 fois la normale, plafond à 2,1 % (49,47)"
-  },
-  {
-   "ticker": "SE",
-   "name": "Sea Limited",
-   "currency": "USD",
-   "price": 76.24,
-   "chg_1d": 0.0014,
-   "rvol": 2.039,
-   "score": 43.29,
-   "breakout": true,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "volume 2,0 fois la normale"
   }
  ]
 }
