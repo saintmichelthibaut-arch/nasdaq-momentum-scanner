@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-30T02:11:20+00:00",
+ "generated_at_utc": "2026-12-30T12:43:02+00:00",
  "market_date": {
   "US": "2026-12-29",
   "EU": "2026-12-29"
@@ -28,74 +28,18 @@
    "reason": "le volume accélère depuis 4 séances, volume 13,2 fois la normale, plafond à 2,1 % (49,47)"
   },
   {
-   "ticker": "RDDT",
-   "name": "Reddit",
-   "currency": "USD",
-   "price": 107.68,
-   "chg_1d": -0.0393,
-   "rvol": 2.739,
-   "score": 31.09,
-   "breakout": false,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "volume 2,7 fois la normale"
-  },
-  {
    "ticker": "IONQ",
    "name": "IonQ",
    "currency": "USD",
-   "price": 32.09,
-   "chg_1d": 0.0852,
-   "rvol": 2.001,
-   "score": 26.51,
+   "price": 32.05,
+   "chg_1d": 0.0839,
+   "rvol": 2.12,
+   "score": 27.17,
    "breakout": false,
    "triggers": [
     "rvol"
    ],
-   "reason": "volume 2,0 fois la normale"
-  },
-  {
-   "ticker": "SE",
-   "name": "Sea Limited",
-   "currency": "USD",
-   "price": 74.01,
-   "chg_1d": -0.029,
-   "rvol": 2.031,
-   "score": 20.98,
-   "breakout": false,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "volume 2,0 fois la normale"
-  },
-  {
-   "ticker": "BBAI",
-   "name": "BigBear.ai",
-   "currency": "USD",
-   "price": 1.705,
-   "chg_1d": 0.0333,
-   "rvol": 2.299,
-   "score": 18.52,
-   "breakout": false,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "volume 2,3 fois la normale"
-  },
-  {
-   "ticker": "RDW",
-   "name": "Redwire",
-   "currency": "USD",
-   "price": 6.15,
-   "chg_1d": 0.0,
-   "rvol": 3.106,
-   "score": 15.8,
-   "breakout": false,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "volume 3,1 fois la normale"
+   "reason": "volume 2,1 fois la normale"
   }
  ]
 }
