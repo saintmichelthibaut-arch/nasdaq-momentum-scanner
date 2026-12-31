@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-30T12:43:02+00:00",
+ "generated_at_utc": "2026-12-31T01:16:57+00:00",
  "market_date": {
-  "US": "2026-12-29",
-  "EU": "2026-12-29"
+  "US": "2026-12-30",
+  "EU": "2026-12-30"
  },
  "profile": "swing",
  "rules": {
@@ -31,15 +31,72 @@
    "ticker": "IONQ",
    "name": "IonQ",
    "currency": "USD",
-   "price": 32.05,
-   "chg_1d": 0.0839,
-   "rvol": 2.12,
-   "score": 27.17,
+   "price": 33.92,
+   "chg_1d": 0.0583,
+   "rvol": 3.212,
+   "score": 53.3,
+   "breakout": false,
+   "triggers": [
+    "rvol",
+    "volume_accel"
+   ],
+   "reason": "le volume accélère depuis 3 séances, volume 3,2 fois la normale"
+  },
+  {
+   "ticker": "S",
+   "name": "SentinelOne",
+   "currency": "USD",
+   "price": 39.43,
+   "chg_1d": 0.0779,
+   "rvol": 3.787,
+   "score": 37.68,
+   "breakout": true,
+   "triggers": [
+    "rvol"
+   ],
+   "reason": "volume en hausse 3 séances d'affilée, volume 3,8 fois la normale"
+  },
+  {
+   "ticker": "SNAP",
+   "name": "Snap",
+   "currency": "USD",
+   "price": 5.89,
+   "chg_1d": 0.0556,
+   "rvol": 2.057,
+   "score": 25.09,
    "breakout": false,
    "triggers": [
     "rvol"
    ],
    "reason": "volume 2,1 fois la normale"
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "currency": "USD",
+   "price": 136.575,
+   "chg_1d": -0.0252,
+   "rvol": 2.064,
+   "score": 19.76,
+   "breakout": false,
+   "triggers": [
+    "rvol"
+   ],
+   "reason": "volume 2,1 fois la normale"
+  },
+  {
+   "ticker": "CCJ",
+   "name": "Cameco",
+   "currency": "USD",
+   "price": 65.48,
+   "chg_1d": -0.0122,
+   "rvol": 2.273,
+   "score": 12.02,
+   "breakout": false,
+   "triggers": [
+    "rvol"
+   ],
+   "reason": "volume en hausse 3 séances d'affilée, volume 2,3 fois la normale"
   }
  ]
 }
