@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-31T12:58:23+00:00",
+ "generated_at_utc": "2027-01-01T01:35:30+00:00",
  "market_date": {
-  "US": "2026-12-30",
-  "EU": "2026-12-30"
+  "US": "2026-12-31",
+  "EU": "2026-12-31"
  },
  "profile": "swing",
  "rules": {
@@ -28,74 +28,18 @@
    "reason": "le volume accélère depuis 4 séances, volume 13,2 fois la normale, plafond à 2,1 % (49,47)"
   },
   {
-   "ticker": "QLYS",
-   "name": "Qualys",
+   "ticker": "RBRK",
+   "name": "Rubrik",
    "currency": "USD",
-   "price": 256.69,
-   "chg_1d": 0.0388,
-   "rvol": 1.544,
-   "score": 56.35,
-   "breakout": true,
-   "triggers": [
-    "breakout_volume"
-   ],
-   "reason": "volume en hausse 3 séances d'affilée, cassure du plus haut 52 semaines à 255,98"
-  },
-  {
-   "ticker": "OKTA",
-   "name": "Okta",
-   "currency": "USD",
-   "price": 254.05,
-   "chg_1d": 0.0476,
-   "rvol": 1.598,
-   "score": 51.97,
-   "breakout": true,
-   "triggers": [
-    "breakout_volume"
-   ],
-   "reason": "volume en hausse 3 séances d'affilée, cassure du plus haut 52 semaines à 244,99"
-  },
-  {
-   "ticker": "DUOL",
-   "name": "Duolingo",
-   "currency": "USD",
-   "price": 171.07,
-   "chg_1d": 0.0058,
-   "rvol": 2.055,
-   "score": 49.57,
+   "price": 167.98,
+   "chg_1d": 0.0204,
+   "rvol": 1.622,
+   "score": 53.89,
    "breakout": false,
    "triggers": [
-    "rvol"
+    "volume_accel"
    ],
-   "reason": "volume 2,1 fois la normale, plafond à 6,4 % (182,00)"
-  },
-  {
-   "ticker": "S",
-   "name": "SentinelOne",
-   "currency": "USD",
-   "price": 39.41,
-   "chg_1d": 0.0774,
-   "rvol": 2.373,
-   "score": 35.88,
-   "breakout": true,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "volume en hausse 3 séances d'affilée, volume 2,4 fois la normale"
-  },
-  {
-   "ticker": "SE",
-   "name": "Sea Limited",
-   "currency": "USD",
-   "price": 72.49,
-   "chg_1d": -0.0207,
-   "rvol": 2.314,
-   "score": 17.78,
-   "breakout": false,
-   "triggers": [
-    "rvol"
-   ],
-   "reason": "volume 2,3 fois la normale"
+   "reason": "le volume accélère régulièrement"
   }
  ]
 }
