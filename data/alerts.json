@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2027-01-01T01:35:30+00:00",
+ "generated_at_utc": "2027-01-01T02:05:52+00:00",
  "market_date": {
   "US": "2026-12-31",
   "EU": "2026-12-31"
@@ -34,7 +34,7 @@
    "price": 167.98,
    "chg_1d": 0.0204,
    "rvol": 1.622,
-   "score": 53.89,
+   "score": 53.88,
    "breakout": false,
    "triggers": [
     "volume_accel"
